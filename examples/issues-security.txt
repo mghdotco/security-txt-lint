@@ -1,0 +1,10 @@
+Contact: http://example.com/report
+Contact: security@example.com
+Expires: 2026-01-01T00:00:00Z
+Expires: 2027-06-01T00:00:00Z
+Canonical: http://example.com/security.txt
+Encryption: not-a-uri
+Preferred-Languages: en, 123bad
+Policy: http://example.com/policy
+Custom-Header: value
+bad line without colon

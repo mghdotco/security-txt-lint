@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "security-txt-lint"
+version = "1.0.0"
+description = "Zero-dependency Python 3.10+ RFC 9116 security.txt validator, expiration checker, PGP clearsign inspector, generator, and CI gate."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [
+  { name = "MGH.CO" }
+]
+keywords = ["security-txt", "rfc9116", "security", "vulnerability-disclosure", "well-known", "linter", "cli", "devops"]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "Intended Audience :: System Administrators",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Security",
+  "Topic :: Software Development :: Quality Assurance"
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://mghdotco.ir"
+Repository = "https://github.com/mghdotco/security-txt-lint"
+Issues = "https://github.com/mghdotco/security-txt-lint/issues"
+
+[project.scripts]
+security-txt-lint = "security_txt_lint.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

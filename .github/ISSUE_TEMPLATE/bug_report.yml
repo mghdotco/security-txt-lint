@@ -1,0 +1,16 @@
+name: Bug Report
+description: Report an RFC 9116 validation issue or CLI bug
+labels: ["bug"]
+body:
+  - type: textarea
+    id: sample
+    attributes:
+      label: Minimal security.txt Snippet
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Expected vs Actual Behavior
+    validations:
+      required: true
